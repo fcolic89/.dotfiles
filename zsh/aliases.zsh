@@ -20,7 +20,7 @@ alias py="python3"
 alias e="nvim"
 alias ee="subl"
 alias af="alias | grep"
-alias cdot="cd ~/.dotfiles"
+alias cdot="cd $DOTFILES"
 alias reload="source $HOME/.zshrc"
 
 alias ls='ls --color=tty'
